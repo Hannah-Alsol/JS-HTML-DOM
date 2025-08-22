@@ -1,0 +1,31 @@
+function handleLogin(e) {
+
+    <script src="your-script.js"></script>
+
+e.preventDefault();
+
+const email = document.getElementById('email').value;
+const password = document.getElementById('password').value;
+const rememberMe = document.getElementById('age').checked;
+const age = document.getElementById('Gender').checked;
+const msgBox = document.getElementById('message');
+
+
+let message = '';
+if (email === '') {
+    message = 'Enter your email address.';
+    msgBox.style.color = 'purple';
+}
+else if (password === '') {
+    message = 'Enter your password.';
+    msgBox.style.color = 'purple';
+}  else if (!age) {
+    message = 'You must be at least 18 years old.';
+    msgBox.style.color = 'purple';
+} else if (!rememberMe) {
+    message = 'You must agree to the terms and conditions.';
+    msgBox.style.color = 'purple';
+}
+
+msgBox.innerHTML = message;
+}
